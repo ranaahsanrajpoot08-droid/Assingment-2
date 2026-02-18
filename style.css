@@ -1,0 +1,30 @@
+ body {
+            font-family: Arial, sans-serif;
+            background-color: #fcf3f3;
+        }
+
+        .blog-container {
+            width: 600px;
+            margin: 50px auto;   /* Center the blog */
+            padding: 20px;       /* Inner spacing */
+            background-color: rgb(231, 224, 224);
+            border: 2px solid #939191;
+        }
+
+        .title {
+            margin-bottom: 9px;
+        }
+
+        .date {
+            color: gray;
+            margin-bottom: 20px;
+        }
+
+        .content {
+            margin-bottom: 50px;   /* 50px space between paragraphs */
+        }
+
+        /* Remove margin from last paragraph */
+        .content:last-child {
+         margin-bottom: 0;
+        }
